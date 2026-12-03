@@ -1,0 +1,6 @@
+{
+  "name": "Véron Genève – Luxury Watch Boutique",
+  "description": "Timeless style and Swiss precision. Discover curated luxury, sports, smart, and dress watches from Véron Genève with online ordering and concierge delivery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
